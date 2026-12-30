@@ -1,0 +1,7 @@
+seed,model,mae_mw,total_cost_million_gbp,cost_at_48h_million_gbp,displacement_48h_million_gbp
+0,Single-task net,1779.6,-15868.087,-15884.241,-16.154
+0,Multi-task net,1749.8,-15867.935,,
+1,Single-task net,1760.9,-15869.799,-15887.841,-18.042
+1,Multi-task net,1775.8,-15869.285,,
+2,Single-task net,1778.9,-15870.567,-15885.485,-14.918
+2,Multi-task net,1751.6,-15866.196,,
