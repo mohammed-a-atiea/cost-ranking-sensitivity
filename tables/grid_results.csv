@@ -1,0 +1,36 @@
+cell,axis,kind,hours,models,cost_disp,cost_flips,cost_pairs,acc_disp,acc_flips,acc_pairs,winner_cost,winner_acc,top1_cost_same,top1_acc_same,note
+B0,base,base,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+S1,settlement,exact,9361,6,0.4666666666666667,7,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+S2,settlement,exact,9361,6,0.26666666666666666,4,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+X1,extreme hours,exact,9267,6,0.4,6,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+X2,extreme hours,exact,8893,6,0.4,6,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+X3,extreme hours,exact,9361,6,0.3333333333333333,5,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+X4,extreme hours,exact,1873,6,0.3333333333333333,5,15,0.0,0,15,Persistence same-hour,Ridge with weather,False,True,
+X5,extreme hours,exact,7488,6,0.06666666666666667,1,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+R1,price regime,exact,3672,6,0.13333333333333333,2,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+R2,price regime,exact,5689,6,0.4666666666666667,7,15,0.0,0,15,Ridge no weather,Ridge with weather,False,True,
+R3,price regime,exact,3120,6,0.7333333333333333,11,15,0.0,0,15,Ridge no weather,Ridge with weather,False,True,
+R4,price regime,exact,3120,6,0.2,3,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+W1,test window,exact,2209,6,0.3333333333333333,5,15,0.06666666666666667,1,15,Persistence frozen,Ridge with weather,True,True,2025Q4
+W2,test window,exact,2159,6,0.6666666666666666,10,15,0.06666666666666667,1,15,Ridge with weather,Ridge with weather,False,True,2026Q1
+W3,test window,exact,2184,6,0.06666666666666667,1,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,2026Q2
+W4,test window,exact,2208,6,0.13333333333333333,2,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,2026Q3
+W5,test window,exact,8640,6,0.25,-1,15,0.016666666666666666,-1,15,,,,,mean over 4 windows of 90 days
+W6,test window,exact,9360,6,0.3794871794871796,-1,15,0.07692307692307693,-1,15,,,,,mean over 13 windows of 30 days
+M1,error summary,exact,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+M2,error summary,exact,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+M3,error summary,exact,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+M4,error summary,exact,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+U1,unit of analysis,exact,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+K1,candidate set,exact,9361,7,0.0,0,15,0.0,0,15,Persistence frozen,Operator reference,True,False,
+K2,candidate set,exact,9361,7,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+N1,resampling,null,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,point estimates unchanged
+N2,resampling,null,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,point estimates unchanged
+G1,information,info,9361,6,0.6,9,15,0.0,0,15,Multi-task net,Ridge with weather,False,True,
+G2,information,info,9361,6,0.6,9,15,0.0,0,15,Multi-task net,Ridge with weather,False,True,
+G3,information,info,9361,6,0.13333333333333333,2,15,0.0,0,15,Persistence same-hour,Ridge with weather,False,True,
+V1,information,info,9361,6,0.13333333333333333,2,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+V2,information,info,9361,6,0.13333333333333333,2,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,
+GV1,information,info,9361,6,0.4,6,15,0.0,0,15,Persistence same-hour,Ridge with weather,False,True,
+GV3,information,info,9361,6,0.2,3,15,0.0,0,15,Persistence same-hour,Ridge with weather,False,True,
+B0R,information,info,9361,6,0.0,0,15,0.0,0,15,Persistence frozen,Ridge with weather,True,True,

@@ -1,0 +1,106 @@
+cell,a,b,d,d0,flipped,below
+G1,Persistence same-hour,Persistence frozen,-5.695508484600396,43.448548971949094,1,0
+G1,Persistence same-hour,Ridge with weather,3.5961875359926125,-13.574934407464752,1,1
+G1,Persistence same-hour,Ridge no weather,-14.966246703373145,-17.131724438552737,0,0
+G1,Persistence same-hour,Single-task net,-4.311116105115616,-29.657256211764434,0,0
+G1,Persistence same-hour,Multi-task net,10.43389955258317,-19.906765294484103,1,0
+G1,Persistence frozen,Ridge with weather,9.291696020593008,-57.02348337941385,1,0
+G1,Persistence frozen,Ridge no weather,-9.270738218772749,-60.58027341050183,0,0
+G1,Persistence frozen,Single-task net,1.3843923794847797,-73.10580518371353,1,0
+G1,Persistence frozen,Multi-task net,16.129408037183566,-63.3553142664332,1,0
+G1,Ridge with weather,Ridge no weather,-18.562434239365757,-3.556790031087985,0,1
+G1,Ridge with weather,Single-task net,-7.9073036411082285,-16.08232180429968,0,1
+G1,Ridge with weather,Multi-task net,6.837712016590558,-6.3318308870193505,1,1
+G1,Ridge no weather,Single-task net,10.655130598257529,-12.525531773211696,1,1
+G1,Ridge no weather,Multi-task net,25.400146255956315,-2.7750408559313655,1,1
+G1,Single-task net,Multi-task net,14.745015657698787,9.750490917280331,0,1
+G2,Persistence same-hour,Persistence frozen,-5.695508484600396,43.448548971949094,1,0
+G2,Persistence same-hour,Ridge with weather,3.5961875359926125,-13.574934407464752,1,1
+G2,Persistence same-hour,Ridge no weather,-14.966246703373145,-17.131724438552737,0,0
+G2,Persistence same-hour,Single-task net,-4.311116105115616,-29.657256211764434,0,0
+G2,Persistence same-hour,Multi-task net,10.43389955258317,-19.906765294484103,1,0
+G2,Persistence frozen,Ridge with weather,9.291696020593008,-57.02348337941385,1,0
+G2,Persistence frozen,Ridge no weather,-9.270738218772749,-60.58027341050183,0,0
+G2,Persistence frozen,Single-task net,1.3843923794847797,-73.10580518371353,1,0
+G2,Persistence frozen,Multi-task net,16.129408037183566,-63.3553142664332,1,0
+G2,Ridge with weather,Ridge no weather,-18.562434239365757,-3.556790031087985,0,1
+G2,Ridge with weather,Single-task net,-7.9073036411082285,-16.08232180429968,0,1
+G2,Ridge with weather,Multi-task net,6.837712016590558,-6.3318308870193505,1,1
+G2,Ridge no weather,Single-task net,10.655130598257529,-12.525531773211696,1,1
+G2,Ridge no weather,Multi-task net,25.400146255956315,-2.7750408559313655,1,1
+G2,Single-task net,Multi-task net,14.745015657698787,9.750490917280331,0,1
+G3,Persistence same-hour,Persistence frozen,-1.88577581847494,43.448548971949094,1,0
+G3,Persistence same-hour,Ridge with weather,-34.488731499560345,-13.574934407464752,0,1
+G3,Persistence same-hour,Ridge no weather,-27.665417618177344,-17.131724438552737,0,0
+G3,Persistence same-hour,Single-task net,-47.39161357647117,-29.657256211764434,0,0
+G3,Persistence same-hour,Multi-task net,-35.819401598844706,-19.906765294484103,0,0
+G3,Persistence frozen,Ridge with weather,-32.602955681085405,-57.02348337941385,0,0
+G3,Persistence frozen,Ridge no weather,-25.779641799702404,-60.58027341050183,0,0
+G3,Persistence frozen,Single-task net,-45.50583775799623,-73.10580518371353,0,0
+G3,Persistence frozen,Multi-task net,-33.933625780369766,-63.3553142664332,0,0
+G3,Ridge with weather,Ridge no weather,6.823313881383001,-3.556790031087985,1,1
+G3,Ridge with weather,Single-task net,-12.902882076910828,-16.08232180429968,0,1
+G3,Ridge with weather,Multi-task net,-1.3306700992843616,-6.3318308870193505,0,1
+G3,Ridge no weather,Single-task net,-19.72619595829383,-12.525531773211696,0,1
+G3,Ridge no weather,Multi-task net,-8.153983980667363,-2.7750408559313655,0,1
+G3,Single-task net,Multi-task net,11.572211977626466,9.750490917280331,0,1
+V1,Persistence same-hour,Persistence frozen,43.448548971949094,43.448548971949094,0,0
+V1,Persistence same-hour,Ridge with weather,-23.349549561385174,-13.574934407464752,0,1
+V1,Persistence same-hour,Ridge no weather,-11.477009139730399,-17.131724438552737,0,0
+V1,Persistence same-hour,Single-task net,-31.17600651732573,-29.657256211764434,0,0
+V1,Persistence same-hour,Multi-task net,-33.143397088750135,-19.906765294484103,0,0
+V1,Persistence frozen,Ridge with weather,-66.79809853333427,-57.02348337941385,0,0
+V1,Persistence frozen,Ridge no weather,-54.92555811167949,-60.58027341050183,0,0
+V1,Persistence frozen,Single-task net,-74.62455548927483,-73.10580518371353,0,0
+V1,Persistence frozen,Multi-task net,-76.59194606069923,-63.3553142664332,0,0
+V1,Ridge with weather,Ridge no weather,11.872540421654776,-3.556790031087985,1,1
+V1,Ridge with weather,Single-task net,-7.826456955940557,-16.08232180429968,0,1
+V1,Ridge with weather,Multi-task net,-9.79384752736496,-6.3318308870193505,0,1
+V1,Ridge no weather,Single-task net,-19.698997377595333,-12.525531773211696,0,1
+V1,Ridge no weather,Multi-task net,-21.666387949019736,-2.7750408559313655,0,1
+V1,Single-task net,Multi-task net,-1.9673905714244029,9.750490917280331,1,1
+V2,Persistence same-hour,Persistence frozen,43.448548971949094,43.448548971949094,0,0
+V2,Persistence same-hour,Ridge with weather,-23.349549561385174,-13.574934407464752,0,1
+V2,Persistence same-hour,Ridge no weather,-11.477009139730399,-17.131724438552737,0,0
+V2,Persistence same-hour,Single-task net,-31.17600651732573,-29.657256211764434,0,0
+V2,Persistence same-hour,Multi-task net,-33.143397088750135,-19.906765294484103,0,0
+V2,Persistence frozen,Ridge with weather,-66.79809853333427,-57.02348337941385,0,0
+V2,Persistence frozen,Ridge no weather,-54.92555811167949,-60.58027341050183,0,0
+V2,Persistence frozen,Single-task net,-74.62455548927483,-73.10580518371353,0,0
+V2,Persistence frozen,Multi-task net,-76.59194606069923,-63.3553142664332,0,0
+V2,Ridge with weather,Ridge no weather,11.872540421654776,-3.556790031087985,1,1
+V2,Ridge with weather,Single-task net,-7.826456955940557,-16.08232180429968,0,1
+V2,Ridge with weather,Multi-task net,-9.79384752736496,-6.3318308870193505,0,1
+V2,Ridge no weather,Single-task net,-19.698997377595333,-12.525531773211696,0,1
+V2,Ridge no weather,Multi-task net,-21.666387949019736,-2.7750408559313655,0,1
+V2,Single-task net,Multi-task net,-1.9673905714244029,9.750490917280331,1,1
+GV1,Persistence same-hour,Persistence frozen,-5.695508484600396,43.448548971949094,1,0
+GV1,Persistence same-hour,Ridge with weather,-10.263109704099406,-13.574934407464752,0,1
+GV1,Persistence same-hour,Ridge no weather,-14.772130004364953,-17.131724438552737,0,0
+GV1,Persistence same-hour,Single-task net,-10.219294772753528,-29.657256211764434,0,0
+GV1,Persistence same-hour,Multi-task net,-2.223694832865476,-19.906765294484103,0,0
+GV1,Persistence frozen,Ridge with weather,-4.567601219499011,-57.02348337941385,0,0
+GV1,Persistence frozen,Ridge no weather,-9.076621519764558,-60.58027341050183,0,0
+GV1,Persistence frozen,Single-task net,-4.523786288153133,-73.10580518371353,0,0
+GV1,Persistence frozen,Multi-task net,3.4718136517349194,-63.3553142664332,1,0
+GV1,Ridge with weather,Ridge no weather,-4.509020300265547,-3.556790031087985,0,1
+GV1,Ridge with weather,Single-task net,0.043814931345877994,-16.08232180429968,1,1
+GV1,Ridge with weather,Multi-task net,8.03941487123393,-6.3318308870193505,1,1
+GV1,Ridge no weather,Single-task net,4.552835231611425,-12.525531773211696,1,1
+GV1,Ridge no weather,Multi-task net,12.548435171499477,-2.7750408559313655,1,1
+GV1,Single-task net,Multi-task net,7.995599939888052,9.750490917280331,0,1
+GV3,Persistence same-hour,Persistence frozen,-1.88577581847494,43.448548971949094,1,0
+GV3,Persistence same-hour,Ridge with weather,-30.205473683996388,-13.574934407464752,0,1
+GV3,Persistence same-hour,Ridge no weather,-27.537961023670505,-17.131724438552737,0,0
+GV3,Persistence same-hour,Single-task net,-43.809786448267914,-29.657256211764434,0,0
+GV3,Persistence same-hour,Multi-task net,-29.411088349109377,-19.906765294484103,0,0
+GV3,Persistence frozen,Ridge with weather,-28.319697865521448,-57.02348337941385,0,0
+GV3,Persistence frozen,Ridge no weather,-25.652185205195565,-60.58027341050183,0,0
+GV3,Persistence frozen,Single-task net,-41.924010629792974,-73.10580518371353,0,0
+GV3,Persistence frozen,Multi-task net,-27.525312530634437,-63.3553142664332,0,0
+GV3,Ridge with weather,Ridge no weather,2.667512660325883,-3.556790031087985,1,1
+GV3,Ridge with weather,Single-task net,-13.604312764271526,-16.08232180429968,0,1
+GV3,Ridge with weather,Multi-task net,0.7943853348870107,-6.3318308870193505,1,1
+GV3,Ridge no weather,Single-task net,-16.27182542459741,-12.525531773211696,0,1
+GV3,Ridge no weather,Multi-task net,-1.8731273254388725,-2.7750408559313655,0,1
+GV3,Single-task net,Multi-task net,14.398698099158537,9.750490917280331,0,1

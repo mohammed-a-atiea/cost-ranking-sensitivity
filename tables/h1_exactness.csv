@@ -1,0 +1,12 @@
+cell,max_rel_error,worst_model,hours
+S1,1.32487213985165e-16,Persistence frozen,9361
+S2,2.607506600780293e-16,Persistence same-hour,9361
+X1,1.2854439210923872e-16,Persistence frozen,9267
+X2,2.707870876812374e-16,Persistence frozen,8893
+X3,2.526892518921557e-16,Persistence frozen,9361
+X4,3.1733678696925377e-16,Ridge with weather,1873
+X5,1.550948492571003e-16,Multi-task net,7488
+R1,1.6782150611442248e-16,Ridge with weather,3672
+R2,3.9687522244419724e-16,Persistence same-hour,5689
+R3,1.9604044514549582e-16,Ridge no weather,3120
+R4,3.377386968620411e-16,Ridge no weather,3120

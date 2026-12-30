@@ -12,19 +12,21 @@ Usage:
 import argparse, os, sys, time
 import numpy as np, pandas as pd
 from sklearn.linear_model import Ridge
+from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from build_features_at import build, CALC as CAL, NWPV as NWP
 
 CELLS = {
+    "B0R": dict(gate=12, run=("archive",), label="12:00 D-1, 00Z of D-1, the base protocol refitted"),
     # gate = hours before the delivery day's local midnight; run = (mode, offset_days, hour)
     # Every cell is feasible: the run is published at least four hours before the gate.
     "G1":  dict(gate=0,  run=("file", 1, 0),  label="00:00 D, 00Z of D-1"),
     "G2":  dict(gate=0,  run=("file", 1, 12), label="00:00 D, 12Z of D-1"),
     "G3":  dict(gate=36, run=("file", 2, 0),  label="12:00 D-2, 00Z of D-2"),
-    "V1p": dict(gate=12, run=("file", 2, 12), label="12:00 D-1, 12Z of D-2"),
-    "V2p": dict(gate=12, run=("file", 2, 0),  label="12:00 D-1, 00Z of D-2"),
+    "V1": dict(gate=12, run=("file", 2, 12), label="12:00 D-1, 12Z of D-2"),
+    "V2": dict(gate=12, run=("file", 2, 0),  label="12:00 D-1, 00Z of D-2"),
     "GV1": dict(gate=0,  run=("file", 2, 12), label="00:00 D, 12Z of D-2"),
     "GV3": dict(gate=36, run=("file", 3, 12), label="12:00 D-2, 12Z of D-3"),
 }
@@ -84,11 +86,11 @@ def fit_cell(F, seeds=range(10), epochs=EPOCHS, alphas=(0.1, 1.0, 10.0, 100.0), 
             y = F[f"y_{tgt}"].values
             best = None
             for a in alphas:
-                m = Ridge(alpha=a).fit(StandardScaler().fit_transform(X[tr]), y[tr])
-                err = float(np.mean((m.predict(StandardScaler().fit_transform(X[va])) - y[va]) ** 2))
+                m = make_pipeline(StandardScaler(), Ridge(alpha=a)).fit(X[tr], y[tr])
+                err = float(np.mean((m.predict(X[va]) - y[va]) ** 2))
                 if best is None or err < best[0]:
-                    best = (err, m, StandardScaler().fit(X[tr]))
-            out[f"{tag}|{tgt}"] = best[1].predict(best[2].transform(X[te]))
+                    best = (err, m)
+            out[f"{tag}|{tgt}"] = best[1].predict(X[te])
 
     # the net grid: raw_nwp set, three single-task nets and one multi-task net per seed
     cols = CAL + block("load") + block("wind") + block("pv") + NWP
@@ -126,7 +128,7 @@ if __name__ == "__main__":
         F = build(spec["gate"], spec["run"], "2025-10-01", "2025-10-01")
         F = F.iloc[:1].copy()
         out = fit_cell(F, seeds=range(1), epochs=2, masks=True)
-        out.to_csv(f"/workspace/paper2/prep/dryrun_{a.cell}.csv", index=False)
+        out.to_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), f"dryrun_{a.cell}.csv"), index=False)
         print(f"{a.cell} dry-run ok  {spec['label']}  rows_in={len(F)} rows_out={len(out)} "
               f"cols={len(out.columns)} seconds={time.perf_counter()-t0:.2f}")
     else:
@@ -135,7 +137,7 @@ if __name__ == "__main__":
               f"build {time.perf_counter()-t0:.1f} s", flush=True)
         t1 = time.perf_counter()
         out = fit_cell(F)
-        path = a.out or f"/workspace/paper2/prep/cells/{a.cell}.csv"
+        path = a.out or os.path.join(os.path.dirname(os.path.abspath(__file__)), "cells", f"{a.cell}.csv")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         out.to_csv(path, index=False)
         print(f"{a.cell}: {len(out)} rows written to {path}, fit {time.perf_counter()-t1:.1f} s")
