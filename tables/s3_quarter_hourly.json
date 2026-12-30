@@ -1,0 +1,16 @@
+{
+  "cell": "S3",
+  "cost_displacement": 0.0,
+  "flips": 0,
+  "pairs": 15,
+  "winner": "Persistence frozen",
+  "shifts_meur": {
+    "Persistence same-hour": 10.360488699640882,
+    "Persistence frozen": 10.363920910765046,
+    "Ridge with weather": 10.36181093916366,
+    "Ridge no weather": 10.360555533301522,
+    "Single-task net": 10.361155457279892,
+    "Multi-task net": 10.361395652246756
+  },
+  "quarters_complete_share": 0.9997863476124346
+}

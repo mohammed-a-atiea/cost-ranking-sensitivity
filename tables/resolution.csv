@@ -1,0 +1,16 @@
+a,b,base_diff_meur,interval_width_meur,hours_needed,years_needed,resolves_today
+Persistence frozen,Single-task net,-73.106,162.43,46213,5.28,False
+Persistence frozen,Multi-task net,-63.355,149.12,51862,5.92,False
+Persistence frozen,Ridge no weather,-60.58,212.23,114883,13.11,False
+Persistence frozen,Ridge with weather,-57.023,130.45,48992,5.59,False
+Persistence same-hour,Persistence frozen,43.449,86.99,37526,4.28,False
+Persistence same-hour,Single-task net,-29.657,150.64,241512,27.57,False
+Persistence same-hour,Multi-task net,-19.907,135.61,434422,49.59,False
+Persistence same-hour,Ridge no weather,-17.132,214.3,1464811,167.22,False
+Ridge with weather,Single-task net,-16.082,44.08,70338,8.03,False
+Persistence same-hour,Ridge with weather,-13.575,121.13,745348,85.09,False
+Ridge no weather,Single-task net,-12.526,90.69,490777,56.02,False
+Single-task net,Multi-task net,9.75,21.16,44103,5.03,False
+Ridge with weather,Multi-task net,-6.332,29.7,205968,23.51,False
+Ridge with weather,Ridge no weather,-3.557,125.13,11585980,1322.6,False
+Ridge no weather,Multi-task net,-2.775,106.9,13890716,1585.7,False
