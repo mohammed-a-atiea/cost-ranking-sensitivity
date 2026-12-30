@@ -1,0 +1,36 @@
+cell,axis,level,changes,refit,predicted_cost_displacement,predicted_accuracy_displacement,basis_in_the_identity,failure_condition
+B0,base,"12:00 D-1, 00Z, single imbalance price, RMSE, full block, all hours, six schedules",none,no,reference,reference,the cell every displacement is measured against,n/a
+S1,settlement rule,dual-price counterfactual from the sign of the system imbalance,spread,no,"exact, computed",zero,"s enters only through <e,s>; the error vector is untouched","the constructed dual price never opposes the single price on the hours where a pair's difference is concentrated, leaving the axis inert"
+S2,settlement rule,"day-ahead only, no imbalance term",settlement functional,no,"exact, computed",zero,the identity with s replaced by -P,"the day-ahead term dominates because P and s are near-uncorrelated, leaving the axis inert"
+S3,settlement rule,"quarter-hourly settlement, hourly schedule held flat",resolution,no,"exact, computed",zero,"the schedule cancels within the hour, so the ranking arithmetic is unchanged","a schedule shaped within the hour, which this design does not use"
+X1,extreme hours,drop the top 1 per cent of absolute spread,hour set,no,"exact, computed",computed,the covariance channel loses the mass carried by the dropped hours,the top 1 per cent of abs(s) carries a negligible share of sum e*s for every pair
+X2,extreme hours,drop the top 5 per cent of absolute spread,hour set,no,"exact, computed",computed,"as X1, larger removal",as X1
+X3,extreme hours,winsorise the spread at the 1st and 99th percentile,spread,no,"exact, computed",computed,the covariance channel is compressed rather than truncated,"if the spread distribution is light-tailed, winsorising changes nothing"
+X4,extreme hours,"ramp hours only, top quintile of absolute hourly change in realised net load",hour set,no,"exact, computed",computed,the covariance restricted to the ramp quintile,if the cost per MWh of error is equal in ramp and calm hours for the pairs in question
+X5,extreme hours,"calm hours only, the remaining four quintiles",hour set,no,"exact, computed",computed,the covariance restricted to the calm hours,as X4
+R1,price regime,months with negative mean spread,hour set,no,"exact, computed",computed,the bias channel changes sign with the sum of the spread over the cell,the monthly classification does not change the sign of any pairwise difference
+R2,price regime,months with positive mean spread,hour set,no,"exact, computed",computed,"as R1, opposite sign",as R1
+R3,price regime,hours in the top tercile of the spread,hour set,no,"exact, computed",computed,the covariance restricted to high-spread hours,the tercile is too thin to change any sign
+R4,price regime,hours in the bottom tercile of the spread,hour set,no,"exact, computed",computed,the covariance restricted to low-spread hours,as R3
+W1,test window,first calendar quarter of the block,hour set,no,"exact, computed",computed,a shorter H shrinks both channels and raises noise,"within-quarter differences are large relative to the perturbation, so displacement is near zero"
+W2,test window,second calendar quarter,hour set,no,"exact, computed",computed,as W1,as W1
+W3,test window,third calendar quarter,hour set,no,"exact, computed",computed,as W1,as W1
+W4,test window,fourth calendar quarter,hour set,no,"exact, computed",computed,as W1,as W1
+W5,test window,mean over four non-overlapping 90-day windows,hour set,no,"exact, computed",computed,as W1 at a 90-day horizon,as W1
+W6,test window,mean over thirteen non-overlapping 30-day windows,hour set,no,"exact, computed",computed,as W1 at a 30-day horizon,as W1
+M1,error summary,MAE,error summary,no,zero,computed,"Proposition 1, second clause: the cost vector is unchanged",any cost displacement at all falsifies Proposition 1 or reveals a code change
+M2,error summary,"nMAE, divided by mean realised net load",error summary,no,zero,computed,as M1,as M1
+M3,error summary,MASE against seasonal naive at lag 24,error summary,no,zero,computed,as M1,as M1
+M4,error summary,pinball loss at the 0.5 quantile,error summary,no,zero,computed,as M1,as M1
+U1,unit of analysis,accuracy ranked by the mean of the three per-target RMSEs,error summary,no,zero,computed,"the schedule is unchanged, so the cost vector is unchanged","the per-target ranking coincides with the net-load ranking, leaving the axis inert"
+K1,candidate set,add the operator reference as a seventh ranked row,candidate set,no,exact: order among the original six preserved,exact: order among the original six preserved,equation (2) is unchanged for existing pairs; an addition inserts,only a code error can break this
+K2,candidate set,add the boosting row as a seventh ranked row,candidate set,"one-off generation, then fixed",exact: order among the original six preserved,exact: order among the original six preserved,as K1; the boosting row's forecasts are generated once before the grid and held fixed,only a code error can break this
+N1,resampling,block length 24 hours,nothing,no,"null, below 0.05","null, below 0.05",nothing in the identity moves,"the null exceeds 0.05, in which case the resolution is too coarse for any claim"
+N2,resampling,block length 336 hours,nothing,no,"null, below 0.05","null, below 0.05",as N1,as N1
+G1,information cut-off,"00:00 D, 00Z of D-1",errors,yes,"empirical, predicted in [0.2, 0.6]","empirical, predicted in [0.1, 0.5]",Proposition 3; the perturbation must exceed the base resolution to flip a pair,"displacement at or below the base at-risk share, which would make the information set not decision-relevant at this resolution"
+G2,information cut-off,"00:00 D, 12Z of D-1",errors,yes,"empirical, predicted in [0.2, 0.6]","empirical, predicted in [0.1, 0.5]",as G1,as G1
+G3,information cut-off,"12:00 D-2, 00Z of D-2",errors,yes,"empirical, predicted in [0.2, 0.6]","empirical, predicted in [0.1, 0.5]",as G1,as G1
+V1,weather vintage,"12:00 D-1, 12Z of D-2",errors,yes,"empirical, predicted in [0.1, 0.4]","empirical, predicted in [0.05, 0.3]",as G1,as G1
+V2,weather vintage,"12:00 D-1, 00Z of D-2",errors,yes,"empirical, predicted in [0.1, 0.4]","empirical, predicted in [0.05, 0.3]",as G1,as G1
+GV1,cut-off crossed with vintage,"00:00 D, 12Z of D-2",errors,yes,"empirical, predicted in [0.2, 0.6]","empirical, predicted in [0.1, 0.5]",as G1,as G1
+GV3,cut-off crossed with vintage,"12:00 D-2, 12Z of D-3",errors,yes,"empirical, predicted in [0.2, 0.6]","empirical, predicted in [0.1, 0.5]",as G1,as G1
